@@ -130,6 +130,16 @@ const quizCatalog = [
     color: "#e2f3ee",
     book: "#1f7a63",
     url: "https://ahmad9077.github.io/islamic-grade1-quiz/"
+  },
+  {
+    id: "math-grade3",
+    world: "math",
+    card: "Math Grade 3",
+    title: "Math Grade 3",
+    icon: "🧮",
+    color: "#e4ecff",
+    book: "#2f6fde",
+    url: "https://ahmad9077.github.io/math-grade3-quiz/"
   }
 ];
 
@@ -223,7 +233,15 @@ const topicLabels = {
   topic_iman: "أركان الإيمان",
   topic_tawhid: "كلمة التوحيد",
   topic_masad: "سورة المسد",
-  topic_nasr: "سورة النصر"
+  topic_nasr: "سورة النصر",
+  math_grade3: "Math Grade 3",
+  topic_g3_add: "الجمع بالأعمدة",
+  topic_g3_subtract: "الطرح مع الاستلاف",
+  topic_g3_place: "القيمة المنزلية وخط الأعداد",
+  topic_g3_times: "جداول الضرب ٣ و٤ و٨",
+  topic_g3_check: "العملية العكسية والتقدير",
+  topic_g3_problems: "المسائل الكلامية",
+  topic_g3_review: "مراجعة الصف الثاني"
 };
 
 // Messages that come back from Supabase and the admin-users function are in English.
