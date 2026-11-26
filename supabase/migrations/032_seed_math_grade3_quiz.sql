@@ -13,7 +13,7 @@ values (
   'https://ahmad9077.github.io/math-grade3-quiz/',
   '🧮',
   '#e4ecff',
-  170
+  180
 )
 on conflict (id) do update set
   title = excluded.title,
