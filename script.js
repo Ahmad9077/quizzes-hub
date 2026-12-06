@@ -102,6 +102,16 @@ const quizCatalog = [
     url: "https://ahmad9077.github.io/arabic-grade1-quiz/"
   },
   {
+    id: "arabic-grade1-saud",
+    world: "arabic",
+    card: "اللغة العربية",
+    title: "اللغة العربية - سعود",
+    icon: "ع",
+    color: "#d9f1ef",
+    book: "#cc4338",
+    url: "https://ahmad9077.github.io/arabic-grade1-quiz/saud/"
+  },
+  {
     id: "math-grade1",
     world: "math",
     card: "الرياضيات",
@@ -219,6 +229,7 @@ const topicLabels = {
   topic_blend: "تركيب الكلمة",
   topic_copy: "نسخ الحرفين",
   topic_understand: "الفهم والاستيعاب",
+  topic_expression: "التعبير",
   topic_sentences: "الكلمات والجمل",
   topic_vocab: "الحصيلة اللغوية",
   topic_rhetoric: "البلاغة",
