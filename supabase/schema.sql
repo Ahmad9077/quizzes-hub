@@ -62,7 +62,8 @@ values
   ('social-grade1', 'الاجتماعيات - الأول الابتدائي', 'https://ahmad9077.github.io/social-grade1-quiz/', '🇰🇼', '#e3f4ea', 150),
   ('islamic-grade1', 'التربية الإسلامية - الأول الابتدائي', 'https://ahmad9077.github.io/islamic-grade1-quiz/', '🕌', '#e2f3ee', 160),
   ('math-grade3', 'Math Grade 3', 'https://ahmad9077.github.io/math-grade3-quiz/', '🧮', '#e4ecff', 180),
-  ('arabic-grade1-saud', 'اللغة العربية - سعود', 'https://ahmad9077.github.io/arabic-grade1-quiz/saud/', 'ع', '#d9f1ef', 190)
+  ('arabic-grade1-saud', 'اللغة العربية - سعود', 'https://ahmad9077.github.io/arabic-grade1-quiz/saud/', 'ع', '#d9f1ef', 190),
+  ('social-grade1-saud', 'الاجتماعيات - سعود', 'https://ahmad9077.github.io/social-grade1-quiz/saud/', '🇰🇼', '#e3f4ea', 191)
 on conflict (id) do update set
   title = excluded.title,
   url = excluded.url,

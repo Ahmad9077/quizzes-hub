@@ -132,6 +132,16 @@ const quizCatalog = [
     url: "https://ahmad9077.github.io/social-grade1-quiz/"
   },
   {
+    id: "social-grade1-saud",
+    world: "social",
+    card: "الاجتماعيات",
+    title: "الاجتماعيات - سعود",
+    icon: "🇰🇼",
+    color: "#e3f4ea",
+    book: "#151c2e",
+    url: "https://ahmad9077.github.io/social-grade1-quiz/saud/"
+  },
+  {
     id: "islamic-grade1",
     world: "islamic",
     card: "التربية الإسلامية",
