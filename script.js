@@ -152,6 +152,16 @@ const quizCatalog = [
     url: "https://ahmad9077.github.io/islamic-grade1-quiz/"
   },
   {
+    id: "islamic-grade1-saud",
+    world: "islamic",
+    card: "التربية الإسلامية",
+    title: "التربية الإسلامية - سعود",
+    icon: "🕌",
+    color: "#e2f3ee",
+    book: "#1f7a63",
+    url: "https://ahmad9077.github.io/islamic-grade1-quiz/saud/"
+  },
+  {
     id: "math-grade3",
     world: "math",
     card: "Math Grade 3",
