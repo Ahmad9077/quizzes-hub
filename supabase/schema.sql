@@ -143,6 +143,10 @@ grant execute on function public.resolve_login(text) to anon, authenticated;
 grant execute on function public.is_admin() to authenticated;
 grant execute on function public.admin_delete_user(uuid) to authenticated;
 
+-- Only resolve_login() stays callable without signing in (migrations/041_signed_out_surface.sql).
+revoke execute on function public.is_admin() from public, anon;
+revoke execute on function public.admin_delete_user(uuid) from public, anon;
+
 alter table public.quiz_assignments
 add column if not exists difficulty text not null default 'medium';
 

@@ -25,6 +25,12 @@ It is used by an admin account to create child profiles, assign quizzes, and rev
 - `progress-client.js` is loaded by separate quiz repositories and should keep a stable `window.QuizzesHubProgress.record(...)` API.
 - The admin Edge Function creates Supabase Auth users using internal emails like `<username>@users.quizzeshub.local`; the user-facing login remains username/password.
 
+## Privacy (this repository is public)
+- Everything here is readable by anyone, and GitHub Pages serves the whole repository: files under `supabase/`, `docs/` and `tests/` open on the live site with no sign-in.
+- Never write a family name, a group's name, a real account's username or display name, a school's name, an email address or a phone number in any file, comment, test, seed, migration or commit message. Refer to an activity by its id or its public title, and to a group as "a group". Group names, members and results live only in the database, behind sign-in.
+- Before every push, search the diff and the commit messages for such details.
+- New accounts are created only by the Admin page (the `admin-users` function). Public sign-up is turned off in the Supabase Auth settings and must stay off.
+
 ## Sensitive areas (be extra careful)
 - `supabase/schema.sql`: RLS policies, `is_admin()`, `resolve_login()`, `admin_delete_user()`, seeded quiz IDs, and `quiz_progress` assignment checks.
 - `supabase/functions/admin-users/index.ts`: admin authorization, service/secret key handling, Auth user creation, cleanup on partial failures, and CORS behavior.
