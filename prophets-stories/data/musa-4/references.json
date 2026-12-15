@@ -1,0 +1,31 @@
+{
+ "title": "مصادر قصة موسى في الصحراء",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة الأعراف، الآيات ١٣٨–١٤٠، ١٤٢–١٤٥، ١٤٨، ١٥٠–١٥٤، ١٦٠",
+   "url": "https://quran.com/7/138-140",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya138.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة طه، الآيات ٨٥–٩٨",
+   "url": "https://quran.com/20/85-98",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya85.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة البقرة، الآيات ٥٧، ٦٠–٦١، ٦٧–٧٣",
+   "url": "https://quran.com/2/57",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya57.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة المائدة، الآيات ٢٠–٢٦",
+   "url": "https://quran.com/5/20-26",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya20.html",
+   "kind": "quran"
+  }
+ ],
+ "verses": []
+}

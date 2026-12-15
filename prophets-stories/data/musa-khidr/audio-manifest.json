@@ -1,0 +1,133 @@
+{
+ "provider": "ElevenLabs",
+ "model": "eleven_v4",
+ "voice": "Layla - Modern Arabic",
+ "language": "ar",
+ "totalDuration": 305.421,
+ "scenes": [
+  {
+   "id": "01",
+   "audio": "assets/audio/musa-khidr/01.mp3",
+   "duration": 39.763,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 25.442
+    },
+    {
+     "paragraph": 1,
+     "start": 26.042,
+     "end": 39.313
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "audio": "assets/audio/musa-khidr/02.mp3",
+   "duration": 48.432,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 26.379
+    },
+    {
+     "paragraph": 1,
+     "start": 26.979,
+     "end": 47.981
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "audio": "assets/audio/musa-khidr/03.mp3",
+   "duration": 32.01,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 20.561
+    },
+    {
+     "paragraph": 1,
+     "start": 21.161,
+     "end": 31.56
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "audio": "assets/audio/musa-khidr/04.mp3",
+   "duration": 47.049,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 25.356
+    },
+    {
+     "paragraph": 1,
+     "start": 25.956,
+     "end": 46.599
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "audio": "assets/audio/musa-khidr/05.mp3",
+   "duration": 27.34,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 19.695
+    },
+    {
+     "paragraph": 1,
+     "start": 20.295,
+     "end": 26.89
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "audio": "assets/audio/musa-khidr/06.mp3",
+   "duration": 31.971,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 22.762
+    },
+    {
+     "paragraph": 1,
+     "start": 23.362,
+     "end": 31.521
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "audio": "assets/audio/musa-khidr/07.mp3",
+   "duration": 78.856,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 29.116
+    },
+    {
+     "paragraph": 1,
+     "start": 29.716,
+     "end": 59.235
+    },
+    {
+     "paragraph": 2,
+     "start": 59.835,
+     "end": 78.406
+    }
+   ]
+  }
+ ]
+}

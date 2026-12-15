@@ -1,0 +1,70 @@
+{
+ "title": "مصادر قصة آدم عليه السلام",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة البقرة، الآيات ٣٠–٣٨",
+   "url": "https://quran.com/2/30-38",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya30.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الحجر، الآيات ٢٨–٢٩",
+   "url": "https://quran.com/15/28-29",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya28.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة ص، الآيات ٧١–٧٢",
+   "url": "https://quran.com/38/71-72",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura38-aya71.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الأعراف، الآيات ١١–٢٣",
+   "url": "https://quran.com/7/11-23",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya11.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الكهف، الآية ٥٠",
+   "url": "https://quran.com/18/50",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura18-aya50.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة طه، الآيات ١١٧–١٢٣",
+   "url": "https://quran.com/20/117-123",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya117.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة المائدة، الآيات ٢٧–٣١",
+   "url": "https://quran.com/5/27-31",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya27.html",
+   "kind": "quran"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٣٢٦",
+   "url": "https://sunnah.com/bukhari:3326",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٣٣٠",
+   "url": "https://sunnah.com/bukhari:3330",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٣٣٥",
+   "url": "https://sunnah.com/bukhari:3335",
+   "kind": "hadith"
+  }
+ ],
+ "verses": [
+  {
+   "key": "7:23",
+   "label": "سورة الأعراف، الآية ٢٣",
+   "text": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "title": "مصادر قصة إبراهيم وإسماعيل عليهما السلام",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة الصافات، الآيات ١٠٠–١٠٧",
+   "url": "https://quran.com/37/100-107",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura37-aya100.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة إبراهيم، الآية ٣٧",
+   "url": "https://quran.com/14/37",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura14-aya37.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة هود، الآيات ٦٩–٧٦",
+   "url": "https://quran.com/11/69-76",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya69.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الذاريات، الآيات ٢٤–٣٠",
+   "url": "https://quran.com/51/24-30",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya24.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة العنكبوت، الآيات ٣١–٣٢",
+   "url": "https://quran.com/29/31-32",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura29-aya31.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة البقرة، الآيات ١٢٧، ١٢٩",
+   "url": "https://quran.com/2/127",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya127.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الحج، الآيات ٢٦–٢٧",
+   "url": "https://quran.com/22/26-27",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya26.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة النساء، الآية ١٢٥",
+   "url": "https://quran.com/4/125",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya125.html",
+   "kind": "quran"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٣٥٨",
+   "url": "https://sunnah.com/bukhari:3358",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٣٦٤",
+   "url": "https://sunnah.com/bukhari:3364",
+   "kind": "hadith"
+  }
+ ],
+ "verses": [
+  {
+   "key": "2:127",
+   "label": "سورة البقرة، الآية ١٢٧",
+   "text": "وَإِذْ يَرْفَعُ إِبْرَٰهِۦمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+  }
+ ]
+}

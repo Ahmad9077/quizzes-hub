@@ -1,27 +1,59 @@
 {
-  "title": "مصادر قصة إبراهيم والنار",
-  "note": "السرد شرح مبسّط بالمعنى، لا تلاوة قرآنية ولا تقليد لأصوات الشخصيات. الرسوم بيئات توضيحية بلا أنبياء أو بشر أو تماثيل بشرية، ولا تثبت الشكل التاريخي للمكان. لا تُصوَّر الذات الإلهية أو الجن أو الملائكة. للمراجعة الأبوية، وليست اعتمادًا شرعيًا.",
-  "sources": [
-    {
-      "title": "سورة الأنبياء ٥١–٧٠",
-      "url": "https://quran.com/21/51-70",
-      "description": "الرشد ودعوة القوم، كسر الأصنام، محاورة القوم، ومحاولة إحراق إبراهيم ونجاته."
-    },
-    {
-      "title": "تفسير السعدي — الأنبياء ٥٨",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya58.html",
-      "description": "معنى الجذاذ: القطع المكسّرة، وترك كبير الأصنام."
-    },
-    {
-      "title": "تفسير السعدي — الأنبياء ٦٣",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya63.html",
-      "description": "توجيههم إلى سؤال الأصنام لإقامة الحجة على عجزها."
-    },
-    {
-      "title": "تفسير السعدي — الأنبياء ٦٩",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya69.html",
-      "description": "إلقاؤه في النار وحفظ الله له من أذاها."
-    }
-  ],
-  "verses": []
+ "title": "مصادر قصة إبراهيم عليه السلام",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة الأنبياء، الآيات ٥١–٥٢، ٥٧–٧١",
+   "url": "https://quran.com/21/51-52",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya51.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الأنعام، الآيات ٧٤–٧٩",
+   "url": "https://quran.com/6/74-79",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya74.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة مريم، الآيات ٤١–٤٧",
+   "url": "https://quran.com/19/41-47",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya41.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الصافات، الآيات ٨٨–٩٣، ٩٥–٩٧، ٩٩",
+   "url": "https://quran.com/37/88-93",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura37-aya88.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة البقرة، الآيات ٢٥٨، ٢٦٠",
+   "url": "https://quran.com/2/258",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya258.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة العنكبوت، الآية ٢٦",
+   "url": "https://quran.com/29/26",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura29-aya26.html",
+   "kind": "quran"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٤٥٦٣",
+   "url": "https://sunnah.com/bukhari:4563",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٣٥٨",
+   "url": "https://sunnah.com/bukhari:3358",
+   "kind": "hadith"
+  }
+ ],
+ "verses": [
+  {
+   "key": "21:69",
+   "label": "سورة الأنبياء، الآية ٦٩",
+   "text": "قُلْنَا يَٰنَارُ كُونِى بَرْدًۭا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ"
+  }
+ ]
 }

@@ -1,0 +1,65 @@
+{
+ "title": "مصادر قصة موسى وبنو إسرائيل",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة التحريم، الآية ١١",
+   "url": "https://quran.com/66/11",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura66-aya11.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة غافر، الآية ٢٨",
+   "url": "https://quran.com/40/28",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura40-aya28.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة القصص، الآية ٣٨",
+   "url": "https://quran.com/28/38",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura28-aya38.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الأعراف، الآيات ١٣٠–١٣٥",
+   "url": "https://quran.com/7/130-135",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya130.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الشعراء، الآيات ٥٢–٦٦",
+   "url": "https://quran.com/26/52-66",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya52.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة طه، الآيات ٧٧–٧٨",
+   "url": "https://quran.com/20/77-78",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya77.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة يونس، الآيات ٩٠–٩٢",
+   "url": "https://quran.com/10/90-92",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura10-aya90.html",
+   "kind": "quran"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٤١١",
+   "url": "https://sunnah.com/bukhari:3411",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٢٠٠٤",
+   "url": "https://sunnah.com/bukhari:2004",
+   "kind": "hadith"
+  }
+ ],
+ "verses": [
+  {
+   "key": "26:62",
+   "label": "سورة الشعراء، الآية ٦٢",
+   "text": "قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ"
+  }
+ ]
+}

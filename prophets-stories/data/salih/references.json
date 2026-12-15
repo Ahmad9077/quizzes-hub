@@ -1,52 +1,61 @@
 {
-  "title": "مصادر صالح عليه السلام والناقة",
-  "note": "شرح مبسّط لموقف من القصة، لا سيرة كاملة أو تلاوة. العربية والإنجليزية شرح بصوت راوٍ خارجي، وليستا أصوات الشخصيات. الرسوم بيئية توضيحية ولا تمثل الأنبياء أو البشر ولا تثبت هيئة المكان التاريخية. للمراجعة الأبوية، وليست اعتمادًا شرعيًا.",
-  "sources": [
-    {
-      "title": "النص القرآني وتفسير السعدي — الأعراف ٧٣",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya73.html",
-      "description": "إرسال صالح والناقة آية والتحذير من إيذائها."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأعراف ٧٤",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya74.html",
-      "description": "القصور في السهول ونحت البيوت في الجبال."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأعراف ٧٥",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya75.html",
-      "description": "موقف المؤمنين وسؤال الكبراء."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأعراف ٧٦",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya76.html",
-      "description": "رفض المستكبرين."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الشعراء ١٥٥",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya155.html",
-      "description": "تناوب الماء يومًا للناقة ويومًا للقوم."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الشعراء ١٥٦",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya156.html",
-      "description": "التحذير من إيذاء الناقة."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — هود ٦٥",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya65.html",
-      "description": "عقر الناقة ووعد ثلاثة أيام."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — هود ٦٦",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya66.html",
-      "description": "نجاة صالح والمؤمنين."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — هود ٦٧",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya67.html",
-      "description": "الصيحة ومصير المكذبين."
-    }
-  ],
-  "verses": []
+ "title": "مصادر قصة صالح عليه السلام",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة الأعراف، الآيات ٧٣–٧٩",
+   "url": "https://quran.com/7/73-79",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya73.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الشعراء، الآيات ١٤٦–١٤٩، ١٥٣–١٥٦",
+   "url": "https://quran.com/26/146-149",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya146.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الفجر، الآية ٩",
+   "url": "https://quran.com/89/9",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura89-aya9.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة هود، الآيات ٦١–٦٢، ٦٤–٦٨",
+   "url": "https://quran.com/11/61-62",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya61.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الإسراء، الآية ٥٩",
+   "url": "https://quran.com/17/59",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura17-aya59.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة القمر، الآيات ٢٨–٢٩",
+   "url": "https://quran.com/54/28-29",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya28.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الشمس، الآيات ١١–١٤",
+   "url": "https://quran.com/91/11-14",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya11.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة النمل، الآيات ٤٨–٥١، ٥٣",
+   "url": "https://quran.com/27/48-51",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura27-aya48.html",
+   "kind": "quran"
+  }
+ ],
+ "verses": [
+  {
+   "key": "11:61",
+   "label": "سورة هود، الآية ٦١",
+   "text": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًۭا ۚ قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ ۖ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى قَرِيبٌۭ مُّجِيبٌۭ"
+  }
+ ]
 }

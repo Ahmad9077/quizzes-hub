@@ -1,5 +1,5 @@
 /* قصص الأنبياء: the Hub's sky identity. A pink band like the story card on the child's page,
-   then a white sheet with the fifteen stories. */
+   then a white sheet with the stories in order, from Adam to Isa. */
 :root {
   --ink: #1c2050;
   --ink-2: #5b6090;
@@ -81,3 +81,10 @@ h2 { margin: 0; color: var(--ink); font: 800 15.5px/1.4 var(--display); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition-duration: .01ms !important; }
 }
+
+/* Story order: a short subtitle, the part of a longer story, and a tick for stories finished on this device. */
+.story-card-body > p.story-subtitle { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: -2px 0 0; color: var(--g); font: 600 13px/1.5 var(--text); }
+.story-part { display: inline-block; padding: 1px 8px; border-radius: 999px; background: #fde3ee; color: var(--g); font: 600 11.5px/1.6 var(--text); }
+.story-card.done .story-number { background: #2f9e6a; }
+.story-card.done .story-number::after { content: " ✓"; }
+@media (min-width: 700px) { .story-card-body > p.story-subtitle { font-size: 14px; } }

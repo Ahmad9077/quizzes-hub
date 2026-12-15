@@ -1,47 +1,55 @@
 {
-  "title": "مصادر قصة هود وقوم عاد",
-  "note": "شرح مبسّط لموقف من القصة، لا سيرة كاملة أو تلاوة. العربية والإنجليزية شرح بصوت راوٍ خارجي. الرسوم بيئية توضيحية ولا تمثل الأنبياء أو البشر ولا تحدد هيئة المكان التاريخية. للمراجعة الأبوية، وليست اعتمادًا شرعيًا.",
-  "sources": [
-    {
-      "title": "النص القرآني وتفسير السعدي — الأعراف ٦٥ — دعوة هود",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya65.html",
-      "description": "إرسال هود إلى عاد ودعوته إلى عبادة الله."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأعراف ٦٩ — نعم الله على عاد",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya69.html",
-      "description": "قوة الأجسام ووجودهم بعد قوم نوح."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأعراف ٧٠ — رفض الدعوة واستعجال العذاب",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya70.html",
-      "description": "التمسك بما عبد الآباء وطلب العذاب."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأحقاف ٢١ — الأحقاف",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura46-aya21.html",
-      "description": "دعوة هود في الأحقاف وشرح الاسم."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأحقاف ٢٤ — السحاب والريح",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura46-aya24.html",
-      "description": "ظن السحاب مطرًا وحقيقة الريح."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الأحقاف ٢٥ — مصير المكذبين",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura46-aya25.html",
-      "description": "الهلاك وبقاء المساكن."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — الحاقة ٧ — مدة الريح",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura69-aya7.html",
-      "description": "سبع ليال وثمانية أيام دون تفصيل مؤذٍ."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — هود ٥٨ — النجاة",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya58.html",
-      "description": "نجاة هود والمؤمنين برحمة الله."
-    }
-  ],
-  "verses": []
+ "title": "مصادر قصة هود عليه السلام",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة الأعراف، الآيات ٦٥، ٦٩",
+   "url": "https://quran.com/7/65",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya65.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الشعراء، الآيات ١٢٤–١٣٤",
+   "url": "https://quran.com/26/124-134",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya124.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الفجر، الآيات ٦–٨",
+   "url": "https://quran.com/89/6-8",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura89-aya6.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الأحقاف، الآيات ٢١، ٢٤–٢٥",
+   "url": "https://quran.com/46/21",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura46-aya21.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة هود، الآيات ٥٠–٥٨",
+   "url": "https://quran.com/11/50-58",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya50.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة فصلت، الآية ١٥",
+   "url": "https://quran.com/41/15",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura41-aya15.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الحاقة، الآيات ٦–٨",
+   "url": "https://quran.com/69/6-8",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura69-aya6.html",
+   "kind": "quran"
+  }
+ ],
+ "verses": [
+  {
+   "key": "11:56",
+   "label": "سورة هود، الآية ٥٦",
+   "text": "إِنِّى تَوَكَّلْتُ عَلَى ٱللَّهِ رَبِّى وَرَبِّكُم ۚ مَّا مِن دَآبَّةٍ إِلَّا هُوَ ءَاخِذٌۢ بِنَاصِيَتِهَآ ۚ إِنَّ رَبِّى عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ"
+  }
+ ]
 }

@@ -1,0 +1,133 @@
+{
+ "provider": "ElevenLabs",
+ "model": "eleven_v4",
+ "voice": "Layla - Modern Arabic",
+ "language": "ar",
+ "totalDuration": 314.144,
+ "scenes": [
+  {
+   "id": "01",
+   "audio": "assets/audio/musa-4/01.mp3",
+   "duration": 29.442,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 19.551
+    },
+    {
+     "paragraph": 1,
+     "start": 20.151,
+     "end": 28.992
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "audio": "assets/audio/musa-4/02.mp3",
+   "duration": 51.986,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 17.206
+    },
+    {
+     "paragraph": 1,
+     "start": 17.806,
+     "end": 51.536
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "audio": "assets/audio/musa-4/03.mp3",
+   "duration": 33.386,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 17.383
+    },
+    {
+     "paragraph": 1,
+     "start": 17.983,
+     "end": 32.936
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "audio": "assets/audio/musa-4/04.mp3",
+   "duration": 46.501,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 27.714
+    },
+    {
+     "paragraph": 1,
+     "start": 28.314,
+     "end": 46.051
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "audio": "assets/audio/musa-4/05.mp3",
+   "duration": 49.873,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 34.081
+    },
+    {
+     "paragraph": 1,
+     "start": 34.681,
+     "end": 49.423
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "audio": "assets/audio/musa-4/06.mp3",
+   "duration": 41.237,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 26.104
+    },
+    {
+     "paragraph": 1,
+     "start": 26.704,
+     "end": 40.787
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "audio": "assets/audio/musa-4/07.mp3",
+   "duration": 61.72,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 19.993
+    },
+    {
+     "paragraph": 1,
+     "start": 20.593,
+     "end": 48.525
+    },
+    {
+     "paragraph": 2,
+     "start": 49.125,
+     "end": 61.27
+    }
+   ]
+  }
+ ]
+}

@@ -1,15 +1,60 @@
 {
-  "title": "مصادر قصة نوح والسفينة",
-  "note": "شرح مبسّط لموقف السفينة والطوفان من قصة نوح عليه السلام. السرد العربي والشرح الإنجليزي بصوت راوي خارجي، وليسا تلاوة قرآنية أو تقليدًا لأصوات الشخصيات. الرسوم توضيحية؛ لا تثبت شكل السفينة أو المكان التاريخي. لا يظهر الأنبياء أو البشر في الرسوم. النسخة للمراجعة الأبوية، وليست اعتمادًا شرعيًا.",
-  "sources": [
-    {"title": "سورة هود — من الأمر بصنع السفينة إلى نجاتها، ٣٦–٤٤", "url": "https://quran.com/11/36", "description": "الأمر بصنع السفينة، الركوب، الأمواج، ابن نوح، وانحسار الماء والاستقرار على الجودي. يمكن متابعة الآيات من صفحة المصدر."},
-    {"title": "سورة هود — الهبوط بسلام، ٤٨", "url": "https://quran.com/11/48", "description": "الأمر لنوح بالهبوط من السفينة بسلام وبركات من الله."},
-    {"title": "سورة القمر ١١–١٢ وتفسير السعدي", "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya11.html", "description": "الماء الغزير من السماء؛ وتليها الآية ١٢ في عيون الأرض واجتماع الماء."},
-    {"title": "تفسير السعدي — هود ٣٧–٣٨", "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya37.html", "description": "صنع السفينة بأمر الله وحفظه، ثم سخرية كبراء القوم في الآية التالية."},
-    {"title": "تفسير السعدي — هود ٤٠", "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya40.html", "description": "معنى الزوجين: ذكر وأنثى؛ وركوب المؤمنين واستثناء من أهله من حُكم بغرقه."},
-    {"title": "تفسير السعدي — هود ٤٢–٤٣", "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya42.html", "description": "جريان السفينة في الموج وحفظ الله لها، ثم نداء الابن وغرقه في الآية التالية."},
-    {"title": "تفسير السعدي — هود ٤٤", "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya44.html", "description": "انحسار الماء واستقرار السفينة على جبل الجودي."},
-    {"title": "تفسير السعدي — هود ٤٨", "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya48.html", "description": "شرح الهبوط بسلام وبركات."}
-  ],
-  "verses": []
+ "title": "مصادر قصة نوح عليه السلام",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة نوح، الآيات ٥–١٢، ٢٣",
+   "url": "https://quran.com/71/5-12",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura71-aya5.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة العنكبوت، الآية ١٤",
+   "url": "https://quran.com/29/14",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura29-aya14.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة هود، الآيات ٢٧–٣٣، ٣٦–٤٨",
+   "url": "https://quran.com/11/27-33",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya27.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الشعراء، الآيات ١١١–١١٤",
+   "url": "https://quran.com/26/111-114",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya111.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة القمر، الآيات ١١–١٤",
+   "url": "https://quran.com/54/11-14",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya11.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الصافات، الآية ٧٧",
+   "url": "https://quran.com/37/77",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura37-aya77.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الأعراف، الآية ٦٩",
+   "url": "https://quran.com/7/69",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya69.html",
+   "kind": "quran"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٤٩٢٠",
+   "url": "https://sunnah.com/bukhari:4920",
+   "kind": "hadith"
+  }
+ ],
+ "verses": [
+  {
+   "key": "11:41",
+   "label": "سورة هود، الآية ٤١",
+   "text": "وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌۭ رَّحِيمٌۭ"
+  }
+ ]
 }

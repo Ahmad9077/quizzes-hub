@@ -1,0 +1,184 @@
+{
+ "provider": "ElevenLabs",
+ "model": "eleven_v4",
+ "voice": "Layla - Modern Arabic",
+ "language": "ar",
+ "totalDuration": 377.431,
+ "scenes": [
+  {
+   "id": "01",
+   "audio": "assets/audio/adam/01.mp3",
+   "duration": 34.89,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 15.823
+    },
+    {
+     "paragraph": 1,
+     "start": 16.423,
+     "end": 34.44
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "audio": "assets/audio/adam/02.mp3",
+   "duration": 36.617,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 14.897
+    },
+    {
+     "paragraph": 1,
+     "start": 15.497,
+     "end": 36.167
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "audio": "assets/audio/adam/03.mp3",
+   "duration": 35.251,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 14.955
+    },
+    {
+     "paragraph": 1,
+     "start": 15.555,
+     "end": 34.801
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "audio": "assets/audio/adam/04.mp3",
+   "duration": 42.286,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 16.298
+    },
+    {
+     "paragraph": 1,
+     "start": 16.898,
+     "end": 41.836
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "audio": "assets/audio/adam/05.mp3",
+   "duration": 32.415,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 15.594
+    },
+    {
+     "paragraph": 1,
+     "start": 16.194,
+     "end": 31.965
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "audio": "assets/audio/adam/06.mp3",
+   "duration": 39.016,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 16.76
+    },
+    {
+     "paragraph": 1,
+     "start": 17.36,
+     "end": 38.566
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "audio": "assets/audio/adam/07.mp3",
+   "duration": 34.647,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 18.832
+    },
+    {
+     "paragraph": 1,
+     "start": 19.432,
+     "end": 34.197
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "audio": "assets/audio/adam/08.mp3",
+   "duration": 36.608,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 16.296
+    },
+    {
+     "paragraph": 1,
+     "start": 16.896,
+     "end": 36.158
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "audio": "assets/audio/adam/09.mp3",
+   "duration": 37.64,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 17.93
+    },
+    {
+     "paragraph": 1,
+     "start": 18.53,
+     "end": 37.19
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "audio": "assets/audio/adam/10.mp3",
+   "duration": 48.061,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 12.765
+    },
+    {
+     "paragraph": 1,
+     "start": 13.365,
+     "end": 32.555
+    },
+    {
+     "paragraph": 2,
+     "start": 33.155,
+     "end": 47.611
+    }
+   ]
+  }
+ ]
+}

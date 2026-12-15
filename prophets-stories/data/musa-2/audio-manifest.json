@@ -1,0 +1,111 @@
+{
+ "provider": "ElevenLabs",
+ "model": "eleven_v4",
+ "voice": "Layla - Modern Arabic",
+ "language": "ar",
+ "totalDuration": 272.825,
+ "scenes": [
+  {
+   "id": "01",
+   "audio": "assets/audio/musa-2/01.mp3",
+   "duration": 38.558,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 22.248
+    },
+    {
+     "paragraph": 1,
+     "start": 22.848,
+     "end": 38.108
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "audio": "assets/audio/musa-2/02.mp3",
+   "duration": 45.011,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 23.127
+    },
+    {
+     "paragraph": 1,
+     "start": 23.727,
+     "end": 44.561
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "audio": "assets/audio/musa-2/03.mp3",
+   "duration": 41.291,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 22.32
+    },
+    {
+     "paragraph": 1,
+     "start": 22.92,
+     "end": 40.841
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "audio": "assets/audio/musa-2/04.mp3",
+   "duration": 56.442,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 33.977
+    },
+    {
+     "paragraph": 1,
+     "start": 34.577,
+     "end": 55.992
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "audio": "assets/audio/musa-2/05.mp3",
+   "duration": 51.856,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 27.511
+    },
+    {
+     "paragraph": 1,
+     "start": 28.111,
+     "end": 51.406
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "audio": "assets/audio/musa-2/06.mp3",
+   "duration": 39.666,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 23.593
+    },
+    {
+     "paragraph": 1,
+     "start": 24.193,
+     "end": 39.216
+    }
+   ]
+  }
+ ]
+}

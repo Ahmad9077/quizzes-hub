@@ -1,32 +1,63 @@
 {
-  "title": "مصادر داود عليه السلام وجالوت",
-  "note": "شرح مبسّط لموقف من القصة، لا سيرة كاملة أو تلاوة. العربية والإنجليزية شرح بصوت راوٍ خارجي، وليستا أصوات الشخصيات. الرسوم بيئية توضيحية ولا تمثل الأنبياء أو البشر ولا تثبت هيئة المكان التاريخية. للمراجعة الأبوية، وليست اعتمادًا شرعيًا.",
-  "sources": [
-    {
-      "title": "النص القرآني وتفسير السعدي — البقرة ٢٤٦",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya246.html",
-      "description": "طلب كبراء بني إسرائيل ملكًا من نبي لهم؛ لا يُذكر اسم النبي في النص."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — البقرة ٢٤٧",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya247.html",
-      "description": "اختيار طالوت والاعتراض عليه وفضل العلم والجسم."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — البقرة ٢٤٩",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya249.html",
-      "description": "اختبار النهر والغرفة والعبور، والقليل أمام الكثير."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — البقرة ٢٥٠",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya250.html",
-      "description": "الدعاء بالصبر والثبات والنصر."
-    },
-    {
-      "title": "النص القرآني وتفسير السعدي — البقرة ٢٥١",
-      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya251.html",
-      "description": "النصر وقتل داود جالوت؛ الملك والحكمة بمعنى النبوة في تفسير السعدي."
-    }
-  ],
-  "verses": []
+ "title": "مصادر قصة داود عليه السلام",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة البقرة، الآيات ٢٤٦–٢٥١",
+   "url": "https://quran.com/2/246-251",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya246.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة النساء، الآية ١٦٣",
+   "url": "https://quran.com/4/163",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya163.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة سبأ، الآيات ١٠–١١",
+   "url": "https://quran.com/34/10-11",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura34-aya10.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة ص، الآيات ١٨–١٩، ٢٦",
+   "url": "https://quran.com/38/18-19",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura38-aya18.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الأنبياء، الآيات ٧٨–٨٠",
+   "url": "https://quran.com/21/78-80",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya78.html",
+   "kind": "quran"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٣٩٥٧",
+   "url": "https://sunnah.com/bukhari:3957",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ١١٣١",
+   "url": "https://sunnah.com/bukhari:1131",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٥٠٤٨",
+   "url": "https://sunnah.com/bukhari:5048",
+   "kind": "hadith"
+  },
+  {
+   "title": "صحيح البخاري، الحديث ٢٠٧٢",
+   "url": "https://sunnah.com/bukhari:2072",
+   "kind": "hadith"
+  }
+ ],
+ "verses": [
+  {
+   "key": "2:250",
+   "label": "سورة البقرة، الآية ٢٥٠",
+   "text": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ"
+  }
+ ]
 }

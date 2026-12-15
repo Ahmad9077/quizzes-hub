@@ -1,0 +1,64 @@
+{
+ "title": "مصادر قصة موسى وفرعون",
+ "note": "السرد شرحٌ مبسّط بصوت راوٍ، وليس تلاوةً للقرآن. أحداث القصة من القرآن الكريم، ومن أحاديث صحيح البخاري، ومن كتب التفسير المعتمدة مثل تفسير ابن كثير والسعدي. الآيات المكتوبة على الشاشة من مصحف تنزيل بالرسم العثماني، ولا يقرؤها الصوت. الرسوم توضيحية، ولا تُظهر الأنبياء ولا الملائكة ولا أيّ إنسان.",
+ "sources": [
+  {
+   "title": "سورة طه، الآيات ٩–١٣، ١٧–٤٤، ٤٧–٧٦",
+   "url": "https://quran.com/20/9-13",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya9.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة القصص، الآيات ٢٩–٣٢",
+   "url": "https://quran.com/28/29-32",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura28-aya29.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة النمل، الآيات ١٠–١٢",
+   "url": "https://quran.com/27/10-12",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura27-aya10.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الشعراء، الآيات ١٦–٣٧، ٤١–٤٨",
+   "url": "https://quran.com/26/16-37",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura26-aya16.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة النازعات، الآية ٢٤",
+   "url": "https://quran.com/79/24",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura79-aya24.html",
+   "kind": "quran"
+  },
+  {
+   "title": "سورة الأعراف، الآيات ١١٣–١٢٦",
+   "url": "https://quran.com/7/113-126",
+   "tafsir": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya113.html",
+   "kind": "quran"
+  }
+ ],
+ "verses": [
+  {
+   "key": "20:25",
+   "label": "سورة طه، الآية ٢٥",
+   "text": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى"
+  },
+  {
+   "key": "20:26",
+   "label": "سورة طه، الآية ٢٦",
+   "text": "وَيَسِّرْ لِىٓ أَمْرِى"
+  },
+  {
+   "key": "20:27",
+   "label": "سورة طه، الآية ٢٧",
+   "text": "وَٱحْلُلْ عُقْدَةًۭ مِّن لِّسَانِى"
+  },
+  {
+   "key": "20:28",
+   "label": "سورة طه، الآية ٢٨",
+   "text": "يَفْقَهُوا۟ قَوْلِى"
+  }
+ ]
+}

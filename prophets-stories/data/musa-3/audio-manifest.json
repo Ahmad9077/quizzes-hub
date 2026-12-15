@@ -1,0 +1,145 @@
+{
+ "provider": "ElevenLabs",
+ "model": "eleven_v4",
+ "voice": "Layla - Modern Arabic",
+ "language": "ar",
+ "totalDuration": 225.886,
+ "scenes": [
+  {
+   "id": "01",
+   "audio": "assets/audio/musa-3/01.mp3",
+   "duration": 55.21,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 28.878
+    },
+    {
+     "paragraph": 1,
+     "start": 29.478,
+     "end": 54.76
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "audio": "assets/audio/musa-3/02.mp3",
+   "duration": 43.819,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 23.484
+    },
+    {
+     "paragraph": 1,
+     "start": 24.084,
+     "end": 43.369
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "audio": "assets/audio/musa-3/03.mp3",
+   "duration": 15.818,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 7.24
+    },
+    {
+     "paragraph": 1,
+     "start": 7.84,
+     "end": 15.368
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "audio": "assets/audio/musa-3/04.mp3",
+   "duration": 27.087,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 17.958
+    },
+    {
+     "paragraph": 1,
+     "start": 18.558,
+     "end": 26.637
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "audio": "assets/audio/musa-3/05.mp3",
+   "duration": 20.968,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 14.691
+    },
+    {
+     "paragraph": 1,
+     "start": 15.291,
+     "end": 20.518
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "audio": "assets/audio/musa-3/06.mp3",
+   "duration": 15.546,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 7.942
+    },
+    {
+     "paragraph": 1,
+     "start": 8.542,
+     "end": 15.096
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "audio": "assets/audio/musa-3/07.mp3",
+   "duration": 20.839,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 14.192
+    },
+    {
+     "paragraph": 1,
+     "start": 14.792,
+     "end": 20.389
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "audio": "assets/audio/musa-3/08.mp3",
+   "duration": 26.6,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 8.672
+    },
+    {
+     "paragraph": 1,
+     "start": 9.272,
+     "end": 26.15
+    }
+   ]
+  }
+ ]
+}

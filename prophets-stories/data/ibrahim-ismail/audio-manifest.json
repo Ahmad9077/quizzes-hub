@@ -1,0 +1,184 @@
+{
+ "provider": "ElevenLabs",
+ "model": "eleven_v4",
+ "voice": "Layla - Modern Arabic",
+ "language": "ar",
+ "totalDuration": 439.585,
+ "scenes": [
+  {
+   "id": "01",
+   "audio": "assets/audio/ibrahim-ismail/01.mp3",
+   "duration": 38.264,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 17.136
+    },
+    {
+     "paragraph": 1,
+     "start": 17.736,
+     "end": 37.814
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "audio": "assets/audio/ibrahim-ismail/02.mp3",
+   "duration": 44.907,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 20.104
+    },
+    {
+     "paragraph": 1,
+     "start": 20.704,
+     "end": 44.457
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "audio": "assets/audio/ibrahim-ismail/03.mp3",
+   "duration": 36.071,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 17.127
+    },
+    {
+     "paragraph": 1,
+     "start": 17.727,
+     "end": 35.621
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "audio": "assets/audio/ibrahim-ismail/04.mp3",
+   "duration": 46.658,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 26.863
+    },
+    {
+     "paragraph": 1,
+     "start": 27.463,
+     "end": 46.208
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "audio": "assets/audio/ibrahim-ismail/05.mp3",
+   "duration": 32.701,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 15.544
+    },
+    {
+     "paragraph": 1,
+     "start": 16.144,
+     "end": 32.251
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "audio": "assets/audio/ibrahim-ismail/06.mp3",
+   "duration": 30.08,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 15.817
+    },
+    {
+     "paragraph": 1,
+     "start": 16.417,
+     "end": 29.63
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "audio": "assets/audio/ibrahim-ismail/07.mp3",
+   "duration": 74.75,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 21.64
+    },
+    {
+     "paragraph": 1,
+     "start": 22.24,
+     "end": 52.924
+    },
+    {
+     "paragraph": 2,
+     "start": 53.524,
+     "end": 74.3
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "audio": "assets/audio/ibrahim-ismail/08.mp3",
+   "duration": 52.933,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 29.812
+    },
+    {
+     "paragraph": 1,
+     "start": 30.412,
+     "end": 52.483
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "audio": "assets/audio/ibrahim-ismail/09.mp3",
+   "duration": 40.812,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 23.542
+    },
+    {
+     "paragraph": 1,
+     "start": 24.142,
+     "end": 40.362
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "audio": "assets/audio/ibrahim-ismail/10.mp3",
+   "duration": 42.41,
+   "segments": [
+    {
+     "paragraph": 0,
+     "start": 0.25,
+     "end": 17.277
+    },
+    {
+     "paragraph": 1,
+     "start": 17.877,
+     "end": 41.96
+    }
+   ]
+  }
+ ]
+}
