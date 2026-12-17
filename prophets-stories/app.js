@@ -13,7 +13,7 @@ const dataDirectory = `data/${slug}/`;
 const positionKey = `prophets-stories:position:${slug}`;
 const doneKey = 'prophets-stories:done';
 const arabicDigits = (n) => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
-const state = { story: null, tracks: new Map(), index: 0, paragraph: 0, started: false, playing: false, wantsAudio: true, muted: false, completed: false, audioFailed: false, pendingSeek: null, version: 0, references: null, wakeLock: null };
+const state = { story: null, tracks: new Map(), index: 0, paragraph: 0, started: false, playing: false, wantsAudio: true, muted: false, completed: false, audioFailed: false, pendingSeek: null, version: 0, references: null, wakeLock: null, video: null };
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -343,6 +343,101 @@ window.addEventListener('resize', fitLayout);
 document.addEventListener('visibilitychange', () => { if (document.hidden && state.playing) pauseNarration({ keepIntent: true }); });
 window.addEventListener('pagehide', () => pauseNarration());
 
+// ---------- the story film (only stories listed in data/videos.json; the cards stay as they are) ----------
+const film = $('story-video');
+let shownChapter = -1;
+function filmChapter(time) {
+  let index = 0;
+  state.video.chapters.forEach((chapter, i) => { if (time + .05 >= chapter.start) index = i; });
+  return index;
+}
+function filmParagraph(index, time) {
+  let paragraph = 0;
+  (state.video.chapters[index].paragraphs || []).forEach((start, i) => { if (time + .05 >= start) paragraph = i; });
+  return Math.min(paragraph, state.story.scenes[index].paragraphs.length - 1);
+}
+function seekFilm(seconds) {
+  const go = () => { try { film.currentTime = seconds; } catch { /* waits for metadata */ } };
+  if (film.readyState >= 1) go(); else film.addEventListener('loadedmetadata', go, { once: true });
+}
+function syncFilm() {
+  if (!state.video) return;
+  const current = filmChapter(film.currentTime || 0);
+  if (current === shownChapter) return;
+  shownChapter = current;
+  $('video-chapters').querySelectorAll('.chapter').forEach((button, i) => button.setAttribute('aria-current', String(i === current)));
+  $('video-chapters').children[current]?.scrollIntoView?.({ block: 'nearest', inline: 'nearest' });
+  $('video-to-cards-label').textContent = `أكمل بالكروت من المشهد ${arabicDigits(current + 1)}`;
+}
+function setupFilm() {
+  const story = state.story;
+  $('video-title').textContent = story.title;
+  $('video-chapters').replaceChildren(...state.video.chapters.map((chapter, i) => {
+    const button = element('button', 'chapter');
+    button.type = 'button';
+    button.append(element('b', '', arabicDigits(i + 1)), element('span', '', story.scenes[i].title));
+    button.addEventListener('click', () => { seekFilm(chapter.start); film.play()?.catch?.(() => {}); });
+    return button;
+  }));
+  if (story.next) {
+    $('video-next').href = storyURL(story.next.slug);
+    $('video-next').replaceChildren(element('span', '', `القصة التالية: ${story.next.title}`), icon('i-left'));
+  }
+  for (const id of ['watch-video', 'header-video', 'closing-video']) $(id).hidden = false;
+}
+function filmMediaSession() {
+  if (!('mediaSession' in navigator)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({ title: `${state.story.title}: فيلم القصة`, artist: 'قصص الأنبياء', artwork: [{ src: new URL(state.video.poster, location.href).href, sizes: '1280x720', type: 'image/jpeg' }] });
+    navigator.mediaSession.setActionHandler('play', () => film.play()?.catch?.(() => {}));
+    navigator.mediaSession.setActionHandler('pause', () => film.pause());
+    navigator.mediaSession.setActionHandler('nexttrack', () => { const i = filmChapter(film.currentTime); if (i < state.video.chapters.length - 1) seekFilm(state.video.chapters[i + 1].start); });
+    navigator.mediaSession.setActionHandler('previoustrack', () => { const i = filmChapter(film.currentTime); seekFilm(state.video.chapters[film.currentTime - state.video.chapters[i].start < 3 ? Math.max(0, i - 1) : i].start); });
+  } catch { /* optional */ }
+}
+// from: 'cover' continues where the film was left, 'reader' starts at the card's scene, 'closing' starts from the beginning.
+function openFilm(from) {
+  if (!state.video) return;
+  if (state.playing) pauseNarration();
+  if (!film.getAttribute('src')) { film.poster = state.video.poster; film.src = state.video.src; }
+  $('video-note').hidden = true;
+  $('video-next').hidden = !(film.ended && state.story.next);
+  $('video-dialog').showModal();
+  document.body.classList.add('modal-open');
+  shownChapter = -1;
+  const scene = Math.min(state.index, state.video.chapters.length - 1);
+  seekFilm(from === 'reader' ? state.video.chapters[scene].start : from === 'closing' || film.ended ? 0 : film.currentTime || 0);
+  syncFilm();
+  filmMediaSession();
+  film.play()?.catch?.(() => { /* the viewer presses play */ });
+}
+$('watch-video').addEventListener('click', () => openFilm('cover'));
+$('header-video').addEventListener('click', () => openFilm('reader'));
+$('closing-video').addEventListener('click', () => openFilm('closing'));
+$('close-video').addEventListener('click', () => $('video-dialog').close());
+$('video-dialog').addEventListener('close', () => {
+  film.pause();
+  document.body.classList.remove('modal-open');
+  updateMediaSession();
+});
+$('video-to-cards').addEventListener('click', () => {
+  const time = film.currentTime || 0, index = filmChapter(time), paragraph = filmParagraph(index, time);
+  $('video-dialog').close();
+  begin(index, paragraph);
+});
+film.addEventListener('timeupdate', syncFilm);
+film.addEventListener('seeked', syncFilm);
+film.addEventListener('play', () => { holdWakeLock(); $('video-next').hidden = true; });
+film.addEventListener('pause', () => { if (!state.playing) releaseWakeLock(); });
+film.addEventListener('ended', () => { markDone(); releaseWakeLock(); if (state.story.next) $('video-next').hidden = false; });
+film.addEventListener('error', () => {
+  if (!film.getAttribute('src')) return;
+  $('video-note').textContent = 'تعذّر تشغيل الفيديو. تحقّق من الاتصال، أو تابع القصة بالكروت.';
+  $('video-note').hidden = false;
+});
+document.addEventListener('visibilitychange', () => { if (document.hidden && !film.paused) film.pause(); });
+window.addEventListener('pagehide', () => film.pause());
+
 // ---------- sources ----------
 function safeURL(value) { try { const url = new URL(value); return url.protocol === 'https:' ? url.href : null; } catch { return null; } }
 function externalLink(text, href) { const a = element('a', '', text); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; }
@@ -391,9 +486,10 @@ $('references-dialog').addEventListener('click', event => {
 // ---------- start ----------
 async function initialize() {
   try {
-    const [storyResponse, manifestResponse] = await Promise.all([
+    const [storyResponse, manifestResponse, videosResponse] = await Promise.all([
       fetch(`${dataDirectory}story.json`, { cache: 'no-cache' }),
       fetch(`${dataDirectory}audio-manifest.json`, { cache: 'no-cache' }).catch(() => null),
+      fetch('data/videos.json', { cache: 'no-cache' }).catch(() => null),
     ]);
     if (storyResponse.status === 404) { location.replace(document.querySelector('[data-hub-link]').href); return; }
     if (!storyResponse.ok) throw new Error('story unavailable');
@@ -402,10 +498,17 @@ async function initialize() {
     if (manifestResponse?.ok) {
       try { for (const item of (await manifestResponse.json()).scenes || []) state.tracks.set(item.id, item); } catch { /* the text still works */ }
     }
+    if (videosResponse?.ok) {
+      try {
+        const info = (await videosResponse.json())[slug];
+        if (info?.src && info.chapters?.length === state.story.scenes.length) state.video = info;
+      } catch { /* the cards still work without the film */ }
+    }
     state.silent = state.tracks.size === 0;
     document.body.dataset.silent = String(state.silent);
     if (requested !== slug) history.replaceState(null, '', storyURL(slug));
     renderCover();
+    if (state.video) setupFilm();
     $('start-label').textContent = state.silent ? 'اقرأ القصة' : 'ابدأ القصة';
     $('start').disabled = false;
     if (!state.silent) { audio.src = state.story.scenes[0].audio; audio.load(); }

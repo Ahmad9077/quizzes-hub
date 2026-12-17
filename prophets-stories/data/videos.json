@@ -1,0 +1,59 @@
+{
+ "hud": {
+  "src": "assets/video/hud.mp4?v=1",
+  "poster": "assets/video/hud-poster.jpg?v=1",
+  "duration": 197.03,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     25.61
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 46.71,
+    "paragraphs": [
+     47.56,
+     63.49
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 75.12,
+    "paragraphs": [
+     75.97,
+     94.39
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 112.42,
+    "paragraphs": [
+     113.27,
+     124.8
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 134.57,
+    "paragraphs": [
+     135.42,
+     151.08
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 163.85,
+    "paragraphs": [
+     164.7,
+     173.64
+    ]
+   }
+  ]
+ }
+}
