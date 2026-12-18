@@ -1,4 +1,167 @@
 {
+ "adam": {
+  "src": "assets/video/adam.mp4?v=1",
+  "poster": "assets/video/adam-poster.jpg?v=1",
+  "duration": 401.63,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     19.42
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 38.89,
+    "paragraphs": [
+     39.74,
+     54.99
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 77.11,
+    "paragraphs": [
+     77.96,
+     93.26
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 113.96,
+    "paragraphs": [
+     114.81,
+     131.46
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 157.84,
+    "paragraphs": [
+     158.69,
+     174.64
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 191.86,
+    "paragraphs": [
+     192.71,
+     209.82
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 232.47,
+    "paragraphs": [
+     233.32,
+     252.51
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 268.72,
+    "paragraphs": [
+     269.57,
+     286.22
+    ]
+   },
+   {
+    "scene": "09",
+    "start": 306.93,
+    "paragraphs": [
+     307.78,
+     326.06
+    ]
+   },
+   {
+    "scene": "10",
+    "start": 346.17,
+    "paragraphs": [
+     347.02,
+     360.13,
+     379.92
+    ]
+   }
+  ]
+ },
+ "nuh": {
+  "src": "assets/video/nuh.mp4?v=1",
+  "poster": "assets/video/nuh-poster.jpg?v=1",
+  "duration": 320.87,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     25.26
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 48.83,
+    "paragraphs": [
+     49.68,
+     67.61
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 92.67,
+    "paragraphs": [
+     93.52,
+     117.95
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 133.8,
+    "paragraphs": [
+     134.65,
+     149.56
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 168.12,
+    "paragraphs": [
+     168.97,
+     189.47
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 203.99,
+    "paragraphs": [
+     204.84,
+     220.53
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 233.76,
+    "paragraphs": [
+     234.61,
+     251.7
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 278.93,
+    "paragraphs": [
+     279.78,
+     291.62
+    ]
+   }
+  ]
+ },
  "hud": {
   "src": "assets/video/hud.mp4?v=1",
   "poster": "assets/video/hud-poster.jpg?v=1",
@@ -52,6 +215,895 @@
     "paragraphs": [
      164.7,
      173.64
+    ]
+   }
+  ]
+ },
+ "salih": {
+  "src": "assets/video/salih.mp4?v=1",
+  "poster": "assets/video/salih-poster.jpg?v=1",
+  "duration": 207.13,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     22.9
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 31.04,
+    "paragraphs": [
+     31.89,
+     51.05
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 66.55,
+    "paragraphs": [
+     67.4,
+     73.69
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 86.26,
+    "paragraphs": [
+     87.11,
+     96.58
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 109.87,
+    "paragraphs": [
+     110.72,
+     125.83
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 134.91,
+    "paragraphs": [
+     135.76,
+     149.75
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 160.19,
+    "paragraphs": [
+     161.04,
+     175.05,
+     190.25
+    ]
+   }
+  ]
+ },
+ "ibrahim": {
+  "src": "assets/video/ibrahim.mp4?v=1",
+  "poster": "assets/video/ibrahim-poster.jpg?v=1",
+  "duration": 378.37,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     25.08
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 43.05,
+    "paragraphs": [
+     43.9,
+     53.37
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 68.37,
+    "paragraphs": [
+     69.22,
+     99.43
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 120.95,
+    "paragraphs": [
+     121.8,
+     144.24
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 156.69,
+    "paragraphs": [
+     157.53,
+     178.06
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 208.79,
+    "paragraphs": [
+     209.64,
+     224.06
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 237.61,
+    "paragraphs": [
+     238.46,
+     250.11
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 263.1,
+    "paragraphs": [
+     263.95,
+     281.64
+    ]
+   },
+   {
+    "scene": "09",
+    "start": 300.73,
+    "paragraphs": [
+     301.58,
+     320.8
+    ]
+   },
+   {
+    "scene": "10",
+    "start": 337.49,
+    "paragraphs": [
+     338.34,
+     358.25
+    ]
+   }
+  ]
+ },
+ "ibrahim-ismail": {
+  "src": "assets/video/ibrahim-ismail.mp4?v=1",
+  "poster": "assets/video/ibrahim-ismail-poster.jpg?v=1",
+  "duration": 463.8,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     20.74
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 42.26,
+    "paragraphs": [
+     43.11,
+     63.57
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 88.77,
+    "paragraphs": [
+     89.62,
+     107.1
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 126.44,
+    "paragraphs": [
+     127.29,
+     154.5
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 174.7,
+    "paragraphs": [
+     175.55,
+     191.44
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 209.0,
+    "paragraphs": [
+     209.85,
+     226.02
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 240.68,
+    "paragraphs": [
+     241.53,
+     263.52,
+     294.81
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 317.03,
+    "paragraphs": [
+     317.88,
+     348.04
+    ]
+   },
+   {
+    "scene": "09",
+    "start": 371.56,
+    "paragraphs": [
+     372.41,
+     396.31
+    ]
+   },
+   {
+    "scene": "10",
+    "start": 413.98,
+    "paragraphs": [
+     414.83,
+     432.45
+    ]
+   }
+  ]
+ },
+ "yusuf": {
+  "src": "assets/video/yusuf.mp4?v=1",
+  "poster": "assets/video/yusuf-poster.jpg?v=1",
+  "duration": 388.27,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     28.34
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 51.21,
+    "paragraphs": [
+     52.06,
+     75.97
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 87.78,
+    "paragraphs": [
+     88.63,
+     104.03
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 120.17,
+    "paragraphs": [
+     121.02,
+     136.93
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 143.43,
+    "paragraphs": [
+     144.28,
+     161.3
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 175.85,
+    "paragraphs": [
+     176.7,
+     194.09
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 202.81,
+    "paragraphs": [
+     203.66,
+     219.92
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 228.49,
+    "paragraphs": [
+     229.34,
+     251.04
+    ]
+   },
+   {
+    "scene": "09",
+    "start": 276.68,
+    "paragraphs": [
+     277.53,
+     305.2
+    ]
+   },
+   {
+    "scene": "10",
+    "start": 326.38,
+    "paragraphs": [
+     327.23,
+     348.46,
+     373.36
+    ]
+   }
+  ]
+ },
+ "yusuf-2": {
+  "src": "assets/video/yusuf-2.mp4?v=1",
+  "poster": "assets/video/yusuf-2-poster.jpg?v=1",
+  "duration": 533.73,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     33.62
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 64.9,
+    "paragraphs": [
+     65.75,
+     84.21
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 100.84,
+    "paragraphs": [
+     101.69,
+     120.63
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 132.64,
+    "paragraphs": [
+     133.49,
+     150.99
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 170.17,
+    "paragraphs": [
+     171.02,
+     192.53
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 214.23,
+    "paragraphs": [
+     215.08,
+     232.77
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 270.0,
+    "paragraphs": [
+     270.85,
+     297.94
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 313.35,
+    "paragraphs": [
+     314.2,
+     335.34
+    ]
+   },
+   {
+    "scene": "09",
+    "start": 357.0,
+    "paragraphs": [
+     357.85,
+     394.16
+    ]
+   },
+   {
+    "scene": "10",
+    "start": 411.87,
+    "paragraphs": [
+     412.72,
+     437.54
+    ]
+   },
+   {
+    "scene": "11",
+    "start": 460.54,
+    "paragraphs": [
+     461.39,
+     488.97,
+     512.21
+    ]
+   }
+  ]
+ },
+ "ayyub": {
+  "src": "assets/video/ayyub.mp4?v=1",
+  "poster": "assets/video/ayyub-poster.jpg?v=1",
+  "duration": 160.77,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 20.95,
+    "paragraphs": [
+     21.8
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 43.9,
+    "paragraphs": [
+     44.75,
+     57.45
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 66.8,
+    "paragraphs": [
+     67.65,
+     80.42
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 89.78,
+    "paragraphs": [
+     90.63,
+     100.56
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 108.75,
+    "paragraphs": [
+     109.6,
+     137.53
+    ]
+   }
+  ]
+ },
+ "musa": {
+  "src": "assets/video/musa.mp4?v=1",
+  "poster": "assets/video/musa-poster.jpg?v=1",
+  "duration": 341.8,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     28.48
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 46.58,
+    "paragraphs": [
+     47.43,
+     66.53
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 83.91,
+    "paragraphs": [
+     84.76,
+     101.75
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 115.77,
+    "paragraphs": [
+     116.62,
+     134.87
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 153.87,
+    "paragraphs": [
+     154.72,
+     181.07
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 213.45,
+    "paragraphs": [
+     214.3,
+     236.67
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 259.6,
+    "paragraphs": [
+     260.45,
+     282.07
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 294.81,
+    "paragraphs": [
+     295.66,
+     311.47
+    ]
+   }
+  ]
+ },
+ "musa-2": {
+  "src": "assets/video/musa-2.mp4?v=1",
+  "poster": "assets/video/musa-2-poster.jpg?v=1",
+  "duration": 290.63,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     25.85
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 42.56,
+    "paragraphs": [
+     43.41,
+     66.89
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 89.17,
+    "paragraphs": [
+     90.02,
+     112.69
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 132.06,
+    "paragraphs": [
+     132.91,
+     167.24
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 190.1,
+    "paragraphs": [
+     190.95,
+     218.81
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 243.56,
+    "paragraphs": [
+     244.41,
+     268.35
+    ]
+   }
+  ]
+ },
+ "musa-3": {
+  "src": "assets/video/musa-3.mp4?v=1",
+  "poster": "assets/video/musa-3-poster.jpg?v=1",
+  "duration": 246.9,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     32.48
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 59.21,
+    "paragraphs": [
+     60.06,
+     83.89
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 104.63,
+    "paragraphs": [
+     105.48,
+     113.07
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 122.05,
+    "paragraphs": [
+     122.9,
+     141.21
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 150.73,
+    "paragraphs": [
+     151.58,
+     166.62
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 173.3,
+    "paragraphs": [
+     174.15,
+     182.44
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 190.45,
+    "paragraphs": [
+     191.3,
+     205.84
+    ]
+   },
+   {
+    "scene": "08",
+    "start": 212.89,
+    "paragraphs": [
+     213.74,
+     222.76
+    ]
+   }
+  ]
+ },
+ "musa-4": {
+  "src": "assets/video/musa-4.mp4?v=1",
+  "poster": "assets/video/musa-4-poster.jpg?v=1",
+  "duration": 333.57,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     23.15
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 33.44,
+    "paragraphs": [
+     34.29,
+     51.85
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 87.03,
+    "paragraphs": [
+     87.88,
+     105.61
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 122.01,
+    "paragraphs": [
+     122.86,
+     150.93
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 170.12,
+    "paragraphs": [
+     170.97,
+     205.4
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 221.59,
+    "paragraphs": [
+     222.44,
+     248.89
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 264.42,
+    "paragraphs": [
+     265.27,
+     285.62,
+     314.15
+    ]
+   }
+  ]
+ },
+ "musa-khidr": {
+  "src": "assets/video/musa-khidr.mp4?v=1",
+  "poster": "assets/video/musa-khidr-poster.jpg?v=1",
+  "duration": 324.83,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     29.04
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 43.76,
+    "paragraphs": [
+     44.61,
+     71.34
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 93.8,
+    "paragraphs": [
+     94.64,
+     115.56
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 127.41,
+    "paragraphs": [
+     128.25,
+     153.96
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 176.05,
+    "paragraphs": [
+     176.9,
+     196.95
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 204.99,
+    "paragraphs": [
+     205.84,
+     228.96
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 238.56,
+    "paragraphs": [
+     239.41,
+     268.88,
+     299.0
+    ]
+   }
+  ]
+ },
+ "dawud": {
+  "src": "assets/video/dawud.mp4?v=1",
+  "poster": "assets/video/dawud-poster.jpg?v=1",
+  "duration": 310.83,
+  "width": 1280,
+  "height": 720,
+  "chapters": [
+   {
+    "scene": "01",
+    "start": 0.0,
+    "paragraphs": [
+     3.25,
+     31.96
+    ]
+   },
+   {
+    "scene": "02",
+    "start": 54.89,
+    "paragraphs": [
+     55.74,
+     72.47
+    ]
+   },
+   {
+    "scene": "03",
+    "start": 79.67,
+    "paragraphs": [
+     80.52,
+     101.21
+    ]
+   },
+   {
+    "scene": "04",
+    "start": 124.84,
+    "paragraphs": [
+     125.69,
+     141.77
+    ]
+   },
+   {
+    "scene": "05",
+    "start": 159.81,
+    "paragraphs": [
+     160.66,
+     177.2
+    ]
+   },
+   {
+    "scene": "06",
+    "start": 197.36,
+    "paragraphs": [
+     198.21,
+     218.55
+    ]
+   },
+   {
+    "scene": "07",
+    "start": 236.78,
+    "paragraphs": [
+     237.62,
+     263.37,
+     284.49
     ]
    }
   ]
